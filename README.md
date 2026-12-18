@@ -1,4 +1,4 @@
 # PracticasVSC
-primer proyecto
+primer proyecto descripcion
 ##descripcion 
 este es un repositorio de prueba 
